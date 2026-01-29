@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f2b90d;
+  --color-primary-dark: #e0a81d;
+  --color-background-light: #f8f8f5;
+  --color-background-dark: #0F0F0F;
+  --color-surface-dark: #1A1A1A;
+  --color-surface-light: #FFFFFF;
+  --color-profit: #10B981;
+  --color-loss: #EF4444;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "Roboto Mono", monospace;
+
+  --shadow-neobrutal: 4px 4px 0px 0px rgba(0,0,0,1);
+  --shadow-neobrutal-sm: 2px 2px 0px 0px rgba(0,0,0,1);
+}
+
+/* Custom Utilities */
+.neobrutal-border {
+  border: 2px solid #333333;
+}
+
+/* Dark Theme (Default) */
+:root,
+[data-theme="dark"] {
+  --bg-primary: var(--color-background-dark);
+  --bg-surface: var(--color-surface-dark);
+  --text-primary: #FFFFFF;
+  --text-secondary: #9CA3AF;
+  --border-color: #333333;
+}
+
+/* Light Theme */
+[data-theme="light"] {
+  --bg-primary: var(--color-background-light);
+  --bg-surface: var(--color-surface-light);
+  --text-primary: #1F2937;
+  --text-secondary: #6B7280;
+  --border-color: #E5E7EB;
+}
+
+[data-theme="light"] .neobrutal-border {
+  border-color: var(--border-color);
+}
+
+[data-theme="light"] .bg-surface-dark {
+  background-color: var(--bg-surface);
+}
+
+[data-theme="light"] .bg-background-dark {
+  background-color: var(--bg-primary);
+}
+
+[data-theme="light"] .text-white {
+  color: var(--text-primary);
+}
+
+[data-theme="light"] .text-gray-400 {
+  color: var(--text-secondary);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+      display: none;
+  }
+  .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+  }
+}
+
