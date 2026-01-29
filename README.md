@@ -80,7 +80,7 @@ A comprehensive trading analytics solution for the Solana ecosystem, featuring a
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/deriverse-dashboard.git
+git clone https://github.com/Iktiarshovo/Deriverse-Trading-Analytics-Dashboard-with-Journal-Portfolio-Analysis
 
 # Navigate to project directory
 cd deriverse-dashboard
